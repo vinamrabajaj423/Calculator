@@ -92,13 +92,3 @@ clearbtn.addEventListener("click",function(){
     solution.innerText="Result: ";
     solution.style.color="black";
 })
-
-
-
-
-
-
-
-
-
-
