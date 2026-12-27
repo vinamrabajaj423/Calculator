@@ -6,40 +6,6 @@ let mul=document.getElementById("mul");
 let div=document.getElementById("div");
 let solution=document.getElementById("result");
 let clearbtn=document.getElementById("clear");
-// let n1=Number(number1.value);
-// let n2=Number(number2.value);
-
-// addition.addEventListener("click",function(){
-//     // let result=n1+n2;
-//     let n1=Number(number1.value);
-//     let n2=Number(number2.value);
-//     solution.innerText="Result : "+(n1+n2);
-// });
-// subtract.addEventListener("click",function(){
-//     // let result=n1+n2;
-//     let n1=Number(number1.value);
-//     let n2=Number(number2.value);
-//     solution.innerText="Result : "+(n1-n2);
-// });
-// mul.addEventListener("click",function(){
-//     // let result=n1+n2;
-//     let n1=Number(number1.value);
-//     let n2=Number(number2.value);
-//     solution.innerText="Result : "+(n1*n2);
-// });
-// division.addEventListener("click",function(){
-//     // let result=n1+n2;
-//     let n1=Number(number1.value);
-//     let n2=Number(number2.value);
-//     if(n2===0){
-//         solution.innerText="Result : "+(n1/n2);
-//     }else{
-//         solution.innerText="Invalid number entered";
-//     }
-
-// });
-
-
 
 function calculate(operation){
     let n1= Number(number1.value);
