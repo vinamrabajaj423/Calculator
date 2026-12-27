@@ -9,6 +9,7 @@ const clearbtn=document.querySelector("#clear");
 const errorMsg=document.querySelector("#error")
 
 function calculate(operation){
+    solution.textContent="Result : "
     clearError()
     const n1= Number(number1.value);
     const n2=Number(number2.value);
@@ -40,7 +41,7 @@ function calculate(operation){
         ans=n1/n2;
         }
     }
-    solution.innerText="Result: "+ans;
+    solution.textContent="Result : "+ans;
 }
 
 add.addEventListener("click",()=> calculate("add"));
@@ -51,14 +52,12 @@ div.addEventListener("click",()=>calculate("div"));
 clearbtn.addEventListener("click",function(){
     number1.value="";
     number2.value="";
-    solution.innerText="Result: ";
+    solution.textContent="Result : ";
     clearError()
 })
 
 //Show Error function
 function showError(msg){
-    console.log("Working")
-    console.log(errorMsg)
     errorMsg.classList.remove("hidden")
     errorMsg.textContent=msg
 }
