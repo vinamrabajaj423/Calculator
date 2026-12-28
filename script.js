@@ -37,10 +37,11 @@ function calculate(operation){
         if(n2===0){
             showError("Cannot divide by 0")
             return
-        }else{
-        ans=n1/n2;
         }
+        ans=n1/n2;
     }
+    //Rounding off the decimal numbers
+    ans=Number(ans.toFixed(10))
     solution.textContent="Result : "+ans;
 }
 
@@ -66,3 +67,13 @@ function showError(msg){
 function clearError(){
     errorMsg.classList.add("hidden")
 }
+number1.addEventListener("keydown",(e)=>{
+    if (e.key==="Enter"){
+        number2.focus()
+    }
+})
+number2.addEventListener("keydown",(e)=>{
+    if(e.key==="Enter"){
+        add.focus()
+    }
+})
